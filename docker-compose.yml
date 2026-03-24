@@ -1,0 +1,10 @@
+services:
+  alloydb-omni:
+    image: google/alloydbomni:latest
+    container_name: alloydb-omni
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: my_db
+      POSTGRES_USER: postgres
+    ports:
+      - "5432:5432"
